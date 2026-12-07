@@ -1,0 +1,7 @@
+{
+  "package": "github-copilot-cli-ai-portable-win64",
+  "target": "GitHub Copilot CLI",
+  "version": "v2.7.2",
+  "arch": "x86_64",
+  "salt": "51ac81"
+}
